@@ -1,0 +1,29 @@
+body{
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #e8eaec;
+  background-image: url('diwali.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  height: 10vh;
+  color: #030c13;
+  line-height: 1.6;
+}
+header {
+  background-color: #f9f9f9;
+  height: 200px;
+  text-align: center
+}
+
+div {
+  padding:50px;
+  max-width: 800px;
+  margin: 20px auto;
+  background-repeat: no-repeat;
+  transition-property: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(252, 255, 88, 0.2);
+}
